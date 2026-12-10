@@ -1,7 +1,11 @@
-# Management briefing — fictional example
+# Decision brief · Dispatch continuity
 
-Decision requested: authorize recovery testing and supplier assurance resources; assign accountable owners and approve a full assessment scope.
+**Decision requested.** Allocate one dispatch shift to repeat the recovery exercise within 30 days. Assign Procurement to validate fallback collection within 45 days. The dispatch owner remains accountable for releasing reconciled consignments.
 
-Two objectives sampled, both partial; 24 remain unassessed. No overall compliance conclusion is possible. Main concerns are unverified recoverability and incomplete supplier assurance. Track remediation actions EX-A01 and EX-A02 with weekly owner updates and independent closure review.
+The simulated service missed its eight-hour recovery target by 90 minutes. Reconciliation took three hours. Operations should test whether a revised sequence brings the full process inside the window. Data loss was two hours, within the four-hour tolerance.
 
-Before reporting regulatory readiness, obtain current ACN annexes, confirm classification and legal deadlines, complete clause-level mapping and evaluate the remaining objectives. Escalate unresolved statutory obligations to management and legal counsel.
+One of two critical providers is 45 days overdue for review. Its fallback capacity is unverified. Procurement should demonstrate a successful fallback collection or bring a sourcing decision to the dispatch owner.
+
+Keep both actions open until the assessment lead verifies the closure records. The review sampled two of 26 catalogue objectives. It supports these decisions only.
+
+[Case and calculations](case-study.md) · [Treatment owners and closure criteria](remediation-plan.csv)
