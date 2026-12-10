@@ -1,3 +1,4 @@
-"Evidence ID","Objective ID","Description","Date","Custodian","Storage reference","Quality","Scope","Reviewer"
-"EX-E01","B01","Synthetic backup job report","2026-12-01","IT Operations","Fictional example","Partial","ERP","Pending"
-"EX-E02","S01","Synthetic supplier register","2026-12-01","Procurement","Fictional example","Partial","Critical suppliers","Pending"
+Evidence ID,Objective ID,Record,Test scope,Observation,Limit
+EX-E01,B01,Procedure and copy log,One sampled day,Targets 8h recovery and 4h data loss. Six of six copies completed,One day of records
+EX-E03,B01,Recovery exercise,One collection cycle,08:00 interruption. 06:00 recovered point. 17:30 first reconciled dispatch,One exercise
+EX-E02,S01,Dependency register and review records,Both critical dependencies,D1 last review day -40. D2 last review day -410. Policy interval 365 days. No exception,Capacity requires separate testing
