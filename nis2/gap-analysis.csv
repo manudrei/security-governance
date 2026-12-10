@@ -1,3 +1,3 @@
-"Gap ID","Objective ID","Scope","Status","Observation","Evidence IDs","Risk","Owner","Reviewer"
-"EX-G01","B01","Fictional ERP","Partial","Backup records exist but restore test unavailable","EX-E01","High","IT Operations","Pending"
-"EX-G02","S01","Fictional suppliers","Partial","Critical supplier reviews incomplete","EX-E02","High","Procurement","Pending"
+Gap ID,Objective ID,Design,Operation,Status,Evidence IDs,Priority rationale,Owner
+EX-G01,B01,Recovery and loss targets defined,9h30 recovery exceeds 8h. 2h loss meets 4h,Partial,EX-E01 and EX-E03,First priority because recovery missed the collection window in the exercise,Dispatch owner
+EX-G02,S01,Annual review and ownership defined,One of two critical providers overdue by 45 days,Partial,EX-E02,Second priority because fallback capacity is uncertain and primary review is current,Procurement
