@@ -1,0 +1,3 @@
+"Action ID","Gap ID","Action","Owner","Priority","Target date","Acceptance criteria","Status","Closure evidence"
+"EX-A01","EX-G01","Conduct isolated restore exercise","IT Operations","High","2027-01-15","Restore verified against approved recovery objectives","Open",""
+"EX-A02","EX-G02","Complete critical supplier reviews","Procurement","High","2027-01-31","All scoped critical suppliers reviewed and exceptions tracked","Open",""

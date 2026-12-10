@@ -1,0 +1,3 @@
+"Gap ID","Objective ID","Scope","Status","Observation","Evidence IDs","Risk","Owner","Reviewer"
+"EX-G01","B01","Fictional ERP","Partial","Backup records exist but restore test unavailable","EX-E01","High","IT Operations","Pending"
+"EX-G02","S01","Fictional suppliers","Partial","Critical supplier reviews incomplete","EX-E02","High","Procurement","Pending"
